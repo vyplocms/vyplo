@@ -4,6 +4,13 @@ All notable changes to Vyplo are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-12-23
+
+### Changed
+
+- **Package & Documentation Sync:** Published `vyplo@1.0.1` as the canonical `latest` release on npm.
+- **MCP & README Updates:** Includes community PR #1 (npm package link in `README.md`) and PR #2 (Antigravity `serverUrl` MCP configuration guide in `docs/DEPLOY_AND_AI_BUILDERS.md`).
+
 ## [1.0.0] - 2026-12-10
 
 Initial public release of **Vyplo**, the Zero-Dependency Edge & AI-Native CMS (Fair Source Core `FSL-1.1-MIT`, converting to MIT after 2 years + `MIT` connectors, CLI, and `/embed.js`).
@@ -24,4 +31,5 @@ Initial public release of **Vyplo**, the Zero-Dependency Edge & AI-Native CMS (F
 - **Branded Zero-Dependency CLI (`npx vyplo`):** Full command suite including `init`, `start`, `demo` (instant 1-command `DEMO_MODE=1` local sandbox), `connect`, `doctor`, `verify`, `import`, `types`, `schema`, `deploy:cf`, `reset-password`, and `--version`.
 - **Production Deployment Tooling:** Multi-stage non-root `Dockerfile`, `docker-compose.yml`, Cloudflare Workers `wrangler.jsonc` with 11 SQL migrations (`0001_core.sql` to `0011_static_pages.sql`), and verified hosting guides for Cloudflare Workers, Hostinger Node.js Shared Hosting, and Docker VPS.
 
+[1.0.1]: https://github.com/vyplocms/vyplo/releases/tag/v1.0.1
 [1.0.0]: https://github.com/vyplocms/vyplo/releases/tag/v1.0.0

@@ -1,6 +1,6 @@
 {
   "name": "vyplo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "The Zero-Dependency Edge & AI-Native CMS for Cloudflare Workers and Node.js (SSR + Headless API v1 + OpenAPI 3.1 + Native MCP Server)",
   "author": "Yassine AMRANY (Vyplo) <contact@vyplo.dev>",
   "license": "SEE LICENSE IN LICENSE",
